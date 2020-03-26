@@ -56,3 +56,5 @@ Es una prueba cuyo objetivo es la verificación de un requisito que especifica c
 ### Security testing
 ### Usability testing
 ### Compatibility testing
+
+https://smartbear.com/learn/automated-testing/software-testing-methodologies/
